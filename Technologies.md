@@ -3,3 +3,8 @@ Interface Framework: Microsoft Presentation Foundation + Prism 5
 Interface Toolkit: Telerik UI for WPF Q3 2014  
 Dependency Injection: Unity  
 Data Persistence: SQLite  
+
+### Assembly Dependencies ###
+
+There are three applications in the suite and they share many assemblies, on top of the WPF + Prism + Telerik stack.
+![Application Dependencies](http://robdixoniii.github.io/Bloom/diagrams/assemblies/application.png)
