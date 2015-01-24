@@ -1,3 +1,12 @@
 PubSub events provided by the Prism libraries form the basis for communication between modules and other runtime elements. While this is an invaluable tool, as events increase in the system, sometimes triggering one another, the system complexity also increases.
 
 To help manage this complexity, we will endeavor to document these events in this section.
+
+# Dynamic Tab Events #
+
+In order to used Prism modules with dynamic tabs (RadPane controls) and not break the dependency injection (i.e. the application shell must not directly instantiate module controls) we must use events.  First, the shell publishes an event that a listening module will handle. For example, the shell publishes the NewLibraryTabEvent, which the library module is subscribing to.
+
+The library module instantiates the necessary controls, and then publishes the AddTabEvent. That event passes the UserControl and header text back inside a Tab object. These values are used to create a new tab.  In this way, the shell does not need to reference LibraryView, or any injected module controls. The controls are passed to the shell as simple UserControl objects. The dependency chain is preserved.
+
+## Diagram ##
+
