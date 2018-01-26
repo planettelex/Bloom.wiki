@@ -31,5 +31,8 @@ These projects are shared by all three Bloom applications.
 * **Bloom.Controls** - UI control components that can be shared by all applications.  This includes user controls, but also models and helper classes.
 * **Bloom.PubSubEvents** - The definition of any PubSub events global to all applications, like a user changed event.
 * **Bloom.Services** - Shared global services covering operations like file system interfacing or changing the skin of the suite.
+* **Bloom.Modules.LibraryModule** - Shared Prism module with global library services, windows, and views.
+* **Bloom.Modules.TaxonomiesModule** - Shared Prism module with global taxonomy services, windows, and views.
+* **Bloom.Modules.UserModule** - Shared Prism module with global user services, windows, and views.
 
 
