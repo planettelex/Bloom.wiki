@@ -35,4 +35,13 @@ These projects are shared by all three Bloom applications.
 * **Bloom.Modules.TaxonomiesModule** - Shared Prism module with global taxonomy services, windows, and views.
 * **Bloom.Modules.UserModule** - Shared Prism module with global user services, windows, and views.
 
+### Player Application Projects ###
 
+* **Bloom.Player.State** - State services shared by all player projects.
+* **Bloom.Player.Modules.MenuModule** - Module for the main menu.
+* **Bloom.Player.Modules.PlayingModule** - Module for the currently playing song.
+* **Bloom.Player.Modules.RecentModule** - Module for the recently played songs.
+* **Bloom.Player.Modules.UpcomingModule** - Module for the upcoming songs to be played.
+* **Bloom.Player.Modules.VisualsModule** - Module for displaying visuals for a song.
+* **Bloom.Player.Modules.VolumeModule** - Module for volume control.
+* **Bloom.Player** - Player application shell.
