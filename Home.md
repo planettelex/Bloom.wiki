@@ -6,6 +6,7 @@ This is a suite for playing, organizing, researching, and sharing music.  It inc
 
 Wiki pages include overviews of:
 
+* [Features](Features)
 * [The Technologies Used](Technologies)
 * [The Assembly Architecture](Assemblies)
 * [PubSub Events](PubSub-Events)
