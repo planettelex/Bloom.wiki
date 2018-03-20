@@ -26,3 +26,24 @@ Namespace: **Bloom.Services**
   * [void](#) **GoToPlayerProcess** ()
 * **SkinningService**
   * [void](#) **SetSkin** (string skinName)
+
+Namespace: **Bloom.Modules.LibraryModule.Services**
+
+* **SharedLibraryService**
+  * [void](#) **CheckLibraryConnections** ()
+  * [void](#) **ConnectLibraries** (List &lt;LibraryConnection&gt; libraryConnections, User user, bool timestamp, bool setLibrary)
+  * [bool](#) **ConnectLibrary** (LibraryConnection libraryConnection, User user, bool timestamp, bool setLibrary)
+  * [LibraryConnection](#) **ConnectNewLibrary** (string filePath)
+  * [List &lt;LibraryConnection&gt;](#) **ListLibraryConnections** ()
+  * [void](#) **RemoveLibraryConnection** (LibraryConnection libraryConnection)
+  * [void](#) **ShowConnectedLibrariesModal** ()
+  * [void](#) **SyncLibraryOwnerAndUser** (LibraryConnection libraryConnection, User user)
+
+Namespace: **Bloom.Modules.UserModule.Services**
+
+* **SharedUserService**
+  * [void](#) **AddUser** (User user)
+  * [void](#) **CheckUser** ()
+  * [User](#) **GetUser** (Guid personId)
+  * [User](#) **InitializeUser** ()
+  * [List &lt;User&gt;](#) **ListUsers** ()
