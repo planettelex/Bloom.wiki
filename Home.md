@@ -1,8 +1,8 @@
 This is a suite for playing, organizing, researching, and sharing music.  It includes:  
 
-* [A music browser](http://robdixoniii.github.io/Bloom/prototypes/browser/#p=home)
-* [A music player](http://robdixoniii.github.io/Bloom/prototypes/player/#p=home)
-* [An analytics application](http://robdixoniii.github.io/Bloom/prototypes/analytics/#p=home)
+* [A Music Browser](http://robdixoniii.github.io/Bloom/prototypes/browser/#p=home)
+* [A Music Player](http://robdixoniii.github.io/Bloom/prototypes/player/#p=home)
+* [An Analytics Viewer](http://robdixoniii.github.io/Bloom/prototypes/analytics/#p=home)
 
 Wiki pages include overviews of:
 
