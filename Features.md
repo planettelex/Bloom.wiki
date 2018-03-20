@@ -1,1 +1,5 @@
-Bloom Suite Features
+## Browser Features ##
+
+## Player Features ##
+
+## Analytics Features ##
