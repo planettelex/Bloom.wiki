@@ -12,76 +12,46 @@ The library module instantiates the necessary controls, and then publishes the A
 
 ## Global Events ##
 
-`public class AddTabEvent : PubSubEvent<TabControl> { }`
-
-`public class ApplicationLoadedEvent : PubSubEvent<object> { }`
-
-`public class ChangeUserEvent : PubSubEvent<User> { }`
-
-`public class CloseAllTabsEvent : PubSubEvent<object> { }`
-
-`public class CloseOtherTabsEvent : PubSubEvent<object> { }`
-
-`public class CloseTabEvent : PubSubEvent<Guid> { }`
-
-`public class ConnectionAddedEvent : PubSubEvent<LibraryConnection> { }`
-
-`public class ConnectionRemovedEvent : PubSubEvent<Guid> { }`
-
-`public class DuplicateTabEvent : PubSubEvent<Guid> { }`
-
-`public class HideSidebarEvent : PubSubEvent<object> { }`
-
-`public class NewGettingStartedTabEvent : PubSubEvent<object> { }`
-
-`public class NewAddMusicTabEvent : PubSubEvent<AddMusicEventModel> { }`
-
-`public class NewAlbumTabEvent : PubSubEvent<Buid> { }`
-
-`public class NewArtistTabEvent : PubSubEvent<Buid> { }`
-
-`public class NewHomeTabEvent : PubSubEvent<object> { }`
-
-`public class NewLibraryTabEvent : PubSubEvent<Guid> { }`
-
-`public class NewPersonTabEvent : PubSubEvent<Buid> { }`
-
-`public class NewPlaylistTabEvent : PubSubEvent<Buid> { }`
-
-`public class NewSongTabEvent : PubSubEvent<Buid> { }`
-
-`public class RestoreAddMusicTabEvent : PubSubEvent<Tab> { }`
-
-`public class RestoreAlbumTabEvent : PubSubEvent<Tab> { }`
-
-`public class RestoreArtistTabEvent : PubSubEvent<Tab> { }`
-
-`public class RestoreGettingStartedTabEvent : PubSubEvent<Tab> { }`
-
-`public class RestoreHomeTabEvent : PubSubEvent<Tab> { }`
-
-`public class RestoreLibraryTabEvent : PubSubEvent<Tab> { }`
-
-`public class RestorePersonTabEvent : PubSubEvent<Tab> { }`
-
-`public class RestorePlaylistTabEvent : PubSubEvent<Tab> { }`
-
-`public class RestoreSongTabEvent : PubSubEvent<Tab> { }`
-
-
-`public class ShowSidebarEvent : PubSubEvent<object> { }`
-
-`public class SidebarToggledEvent : PubSubEvent<bool> { }`
-
-`public class SelectedTabChangedEvent : PubSubEvent<Guid> { }`
-
-
-
-`public class TabAddedEvent : PubSubEvent<Guid> { }`
-
-`public class TabClosedEvent : PubSubEvent<Guid> { }`
-
-`public class TabsClosedEvent : PubSubEvent<object> { }`
-
-`public class UserChangedEvent : PubSubEvent<object> { }`
+* AddTabEvent <[TabControl](#)>
+* ApplicationLoadedEvent 
+* ChangeUserEvent <[User](#)>
+* CloseAllTabsEvent
+* CloseOtherTabsEvent
+* CloseTabEvent <[Guid](#)>
+* ConnectionAddedEvent <[LibraryConnection](#)>
+* ConnectionRemovedEvent <[Guid](#)>
+* CreateNewLibraryEvent
+* DuplicateTabEvent <[Guid](#)>
+* HideSidebarEvent <[Library](#)>
+* NewGettingStartedTabEvent 
+* NewAddMusicTabEvent <[AddMusicEventModel](#)>
+* NewAlbumTabEvent <[Buid](#)>
+* NewArtistTabEvent <[Buid](#)>
+* NewHomeTabEvent
+* NewLibraryTabEvent <[Buid](#)>
+* NewPersonTabEvent <[Buid](#)>
+* NewPlaylistTabEvent <[Buid](#)>
+* NewSongTabEvent <[Buid](#)>
+* RestoreAddMusicTabEvent <[Tab](#)>
+* RestoreAlbumTabEvent <[Tab](#)>
+* RestoreArtistTabEvent <[Tab](#)>
+* RestoreGettingStartedTabEvent <[Tab](#)>
+* RestoreHomeTabEvent <[Tab](#)>
+* RestoreLibraryTabEvent <[Tab](#)>
+* RestorePersonTabEvent <[Tab](#)>
+* RestorePlaylistTabEvent <[Tab](#)>
+* RestoreSongTabEvent <[Tab](#)>
+* SaveStateEvent <[ApplicationState](#)>
+* SelectedTabChangedEvent <[Guid](#)>
+* ShowChangeUserModalEvent
+* ShowConnectedLibrariesModalEvent
+* ShowLibraryPropertiesModalEvent
+* ShowSidebarEvent
+* ShowUserProfileModalEvent
+* SidebarToggledEvent <[bool](#)>
+* TabAddedEvent <[Guid](#)>
+* TabClosedEvent <[Guid](#)>
+* TabsClosedEvent
+* UserChangedEvent
+* UserUpdatedEvent
 
