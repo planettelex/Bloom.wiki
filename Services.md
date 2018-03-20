@@ -1,7 +1,3 @@
-A summary of the service classes and their operations.
-
-## Global Services ##
-
 The following services are available to all applications.  
 Namespace: **Bloom.Services**
 
