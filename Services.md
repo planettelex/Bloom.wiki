@@ -1,1 +1,20 @@
-Services Overview
+A summary of the service classes and their operations.
+
+## Global Services ##
+
+The following services are available to all applications.
+
+* **FileSystemService**
+  * [string](#) **CopyMediaFile** (Library library, MediaFile sourceFile, Song song, Album album)
+  * [string](#) **CopyMediaFile** (Library library, MediaFile sourceFile, Song song, Playlist playlist)
+  * [string](#) **CopyProfileImage** (User user, string filePath)
+  * [string](#) **CreateFolder** (Library library)
+  * [string](#) **CreateFolder** (Library library, Artist artist)
+  * [string](#) **CreateFolder** (Library library, Album album)
+  * [string](#) **CreateFolder** (Library library, Person person)
+  * [string](#) **CreateFolder** (Library library, Playlist playlist)
+  * [List &lt;string&gt;](#) **ListMusicFiles** (string folderPath)
+  * [MediaFile](#) **ReadMediaFile** (string filePath)
+  * [void](#) **MoveAlbumArtwork** (Library library, Album album)
+  * [string](#) **MoveMediaFile** (Library library, SongMedia songMedia, Album album)
+  * [string](#) **SaveAlbumImage** (Library library, Image image, Album album)
