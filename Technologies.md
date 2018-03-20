@@ -29,7 +29,7 @@ These projects are shared by all three Bloom applications.
 * **Bloom.State.Data** - Data persistence of the state domain entities to a SQLite database, separate from the one which saves the main domain entities.
 * **Bloom.Resources** - Globally shared XAML resources, like styles and skin definitions.
 * **Bloom.Controls** - UI control components that can be shared by all applications.  This includes user controls, but also models and helper classes.
-* **Bloom.PubSubEvents** - Definition of any PubSub events global to all applications, like a user changed event.
+* **Bloom.Events** - Definition of any PubSub events global to all applications, like a user changed event.
 * **Bloom.Services** - Shared global services covering operations like file system interfacing or changing the skin of the suite.
 * **Bloom.Modules.LibraryModule** - Shared module with global library services, windows, and views.
 * **Bloom.Modules.TaxonomiesModule** - Shared module with global taxonomy services, windows, and views.
@@ -39,7 +39,7 @@ These projects are shared by all three Bloom applications.
 
 * **Bloom.Browser.State** - State services shared by all browser projects.
 * **Bloom.Browser.Controls** - UI control components that can be shared by all browser modules.
-* **Bloom.Browser.PubSubEvents** - Definition of any PubSub events specific to the browser application.
+* **Bloom.Browser.Events** - Definition of any PubSub events specific to the browser application.
 * **Bloom.Browser.Modules.AlbumModule** - Module for browser album operations and display elements.
 * **Bloom.Browser.Modules.ArtistModule** - Module for browser artist operations and display elements.
 * **Bloom.Browser.Modules.HomeModule** - Module for browser home and getting started display elements.
@@ -65,7 +65,7 @@ These projects are shared by all three Bloom applications.
 
 * **Bloom.Analytics.State** - State services shared by all analytics projects.
 * **Bloom.Analytics.Controls** - UI control components that can be shared by all analytics modules.
-* **Bloom.Analytics.PubSubEvents** - Definition of any PubSub events specific to the analytics application.
+* **Bloom.Analytics.Events** - Definition of any PubSub events specific to the analytics application.
 * **Bloom.Analytics.Modules.AlbumModule** - Module for analytics album operations and display elements.
 * **Bloom.Analytics.Modules.ArtistModule** - Module for analytics artist operations and display elements.
 * **Bloom.Analytics.Modules.HomeModule** - Module for analytics home and getting started display elements.
