@@ -2,7 +2,8 @@ A summary of the service classes and their operations.
 
 ## Global Services ##
 
-The following services are available to all applications.
+The following services are available to all applications.  
+Namespace: **Bloom.Services**
 
 * **FileSystemService**
   * [string](#) **CopyMediaFile** (Library library, MediaFile sourceFile, Song song, Album album)
