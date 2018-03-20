@@ -23,3 +23,9 @@ The following services are available to all applications.
   * [MediaTag](#) **ReadMediaTag** (string filePath)
   * [void](#) **WriteMediaImage** (string filePath, Image mediaImage)
   * [void](#) **WriteMediaTag** (string filePath, MediaTag mediaTag)
+* **ProcessService**
+  * [void](#) **GoToAnalyticsProcess** ()
+  * [void](#) **GoToBrowserProcess** ()
+  * [void](#) **GoToPlayerProcess** ()
+* **SkinningService**
+  * [void](#) **SetSkin** (string skinName)
