@@ -110,3 +110,58 @@ Namespace: **Bloom.Browser.Modules.SongModule.Services**
   * [void](#) **DuplicateSongTab** (Guid tabId)
   * [void](#) **NewSongTab** (Buid songBuid)
   * [void](#) **RestoreSongTab** (Tab tab)
+
+## Analytics Services ##
+The following services are available to the analytics application.
+
+Namespace: **Bloom.Analytics.Modules.AlbumModule.Services**
+
+* **AlbumService**
+  * [void](#) **DuplicateAlbumTab** (Guid tabId)
+  * [void](#) **NewAlbumTab** (Buid albumBuid)
+  * [void](#) **RestoreAlbumTab** (Tab tab)
+
+Namespace: **Bloom.Analytics.Modules.ArtistModule.Services**
+
+* **ArtistService**
+  * [void](#) **DuplicateArtistTab** (Guid tabId)
+  * [void](#) **NewArtistTab** (Buid albumBuid)
+  * [void](#) **RestoreArtistTab** (Tab tab)
+
+Namespace: **Bloom.Analytics.Modules.HomeModule.Services**
+
+* **HomeService**
+  * [void](#) **DuplicateSelectedTab** (Guid selectedTabId)
+  * [void](#) **NewGettingStartedTab** ()
+  * [void](#) **NewHomeTab** ()
+  * [void](#) **RestoreGettingStartedTab** (Tab tab)
+  * [void](#) **RestoreHomeTab** (Tab tab)
+
+Namespace: **Bloom.Analytics.Modules.LibraryModule.Services**
+
+* **LibraryService**
+  * [void](#) **ChangeTabView** (Guid tabId, ViewType viewType)
+  * [void](#) **DuplicateLibraryTab** (Guid tabId)
+  * [void](#) **NewLibraryTab** (Guid libraryId)
+  * [void](#) **RestoreLibraryTab** (Tab tab)
+
+Namespace: **Bloom.Analytics.Modules.PersonModule.Services**
+
+* **PersonService**
+  * [void](#) **DuplicatePersonTab** (Guid tabId)
+  * [void](#) **NewPersonTab** (Buid personBuid)
+  * [void](#) **RestorePersonTab** (Tab tab)
+
+Namespace: **Bloom.Analytics.Modules.PlaylistModule.Services**
+
+* **PlaylistService**
+  * [void](#) **DuplicatePlaylistTab** (Guid tabId)
+  * [void](#) **NewPlaylistTab** (Buid playlistBuid)
+  * [void](#) **RestorePlaylistTab** (Tab tab)
+
+Namespace: **Bloom.Analytics.Modules.SongModule.Services**
+
+* **SongService**
+  * [void](#) **DuplicateSongTab** (Guid tabId)
+  * [void](#) **NewSongTab** (Buid songBuid)
+  * [void](#) **RestoreSongTab** (Tab tab)
