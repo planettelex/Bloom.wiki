@@ -1,7 +1,7 @@
 ### Suite Features ###
 
 * Multiple User Profiles
-* Skinnable UI
+* Skinnable Look and Feel
 
 ### Browser Features ###
 
