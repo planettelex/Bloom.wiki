@@ -10,7 +10,7 @@ Namespace: **Bloom.Services**
   * [string](#) **CreateFolder** (Library library, Album album)
   * [string](#) **CreateFolder** (Library library, Person person)
   * [string](#) **CreateFolder** (Library library, Playlist playlist)
-  * [List &lt;string&gt;](#) **ListMusicFiles** (string folderPath)
+  * [List&lt;string&gt;](#) **ListMusicFiles** (string folderPath)
   * [MediaFile](#) **ReadMediaFile** (string filePath)
   * [void](#) **MoveAlbumArtwork** (Library library, Album album)
   * [string](#) **MoveMediaFile** (Library library, SongMedia songMedia, Album album)
@@ -31,10 +31,10 @@ Namespace: **Bloom.Modules.LibraryModule.Services**
 
 * **SharedLibraryService**
   * [void](#) **CheckLibraryConnections** ()
-  * [void](#) **ConnectLibraries** (List &lt;LibraryConnection&gt; libraryConnections, User user, bool timestamp, bool setLibrary)
+  * [void](#) **ConnectLibraries** (List&lt;LibraryConnection&gt; libraryConnections, User user, bool timestamp, bool setLibrary)
   * [bool](#) **ConnectLibrary** (LibraryConnection libraryConnection, User user, bool timestamp, bool setLibrary)
   * [LibraryConnection](#) **ConnectNewLibrary** (string filePath)
-  * [List &lt;LibraryConnection&gt;](#) **ListLibraryConnections** ()
+  * [List&lt;LibraryConnection&gt;](#) **ListLibraryConnections** ()
   * [void](#) **RemoveLibraryConnection** (LibraryConnection libraryConnection)
   * [void](#) **ShowConnectedLibrariesModal** ()
   * [void](#) **SyncLibraryOwnerAndUser** (LibraryConnection libraryConnection, User user)
@@ -46,4 +46,47 @@ Namespace: **Bloom.Modules.UserModule.Services**
   * [void](#) **CheckUser** ()
   * [User](#) **GetUser** (Guid personId)
   * [User](#) **InitializeUser** ()
-  * [List &lt;User&gt;](#) **ListUsers** ()
+  * [List&lt;User&gt;](#) **ListUsers** ()
+
+## Browser Services ##
+The following services are available to the browser application.
+
+Namespace: **Bloom.Browser.Modules.AlbumModule.Services**
+
+* **AlbumService**
+  * [void](#) **DuplicateAlbumTab** (Guid tabId)
+  * [void](#) **NewAlbumTab** (Buid albumBuid)
+  * [void](#) **RestoreAlbumTab** (Tab tab)
+
+Namespace: **Bloom.Browser.Modules.ArtistModule.Services**
+
+* **ArtistService**
+  * [void](#) **DuplicateArtistTab** (Guid tabId)
+  * [void](#) **NewArtistTab** (Buid albumBuid)
+  * [void](#) **RestoreArtistTab** (Tab tab)
+
+Namespace: **Bloom.Browser.Modules.HomeModule.Services**
+
+* **HomeService**
+  * [void](#) **DuplicateSelectedTab** (Guid selectedTabId)
+  * [void](#) **NewGettingStartedTab** ()
+  * [void](#) **NewHomeTab** ()
+  * [void](#) **RestoreGettingStartedTab** (Tab tab)
+  * [void](#) **RestoreHomeTab** (Tab tab)
+
+Namespace: **Bloom.Browser.Modules.LibraryModule.Services**
+
+* **ImportService**
+  * [void](#) **ImportFiles** (string folderPath, List&lt;Guid&gt; libraryIds, bool copyFiles, ImportPreferences importPreferences)
+  * [bool](#) **IsRunning** ()
+* **LibraryService**
+  * [void](#) **ChangeTabView** (Guid tabId, ViewType viewType)
+  * [void](#) **DuplicateAddMusicTab** (Guid tabId)
+  * [void](#) **DuplicateLibraryTab** (Guid tabId)
+  * [void](#) **NewAddMusicTab** (AddMusicEventModel eventModel)
+  * [void](#) **NewLibraryTab** (Guid libraryId)
+  * [void](#) **RestoreAddMusicTab** (Tab tab)
+  * [void](#) **RestoreLibraryTab** (Tab tab)
+  * [void](#) **ShowAddMusicModal** ()
+  * [void](#) **ShowCreateNewLibraryModal** ()
+
