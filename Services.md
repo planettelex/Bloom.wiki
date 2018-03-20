@@ -90,3 +90,23 @@ Namespace: **Bloom.Browser.Modules.LibraryModule.Services**
   * [void](#) **ShowAddMusicModal** ()
   * [void](#) **ShowCreateNewLibraryModal** ()
 
+Namespace: **Bloom.Browser.Modules.PersonModule.Services**
+
+* **PersonService**
+  * [void](#) **DuplicatePersonTab** (Guid tabId)
+  * [void](#) **NewPersonTab** (Buid personBuid)
+  * [void](#) **RestorePersonTab** (Tab tab)
+
+Namespace: **Bloom.Browser.Modules.PlaylistModule.Services**
+
+* **PlaylistService**
+  * [void](#) **DuplicatePlaylistTab** (Guid tabId)
+  * [void](#) **NewPlaylistTab** (Buid playlistBuid)
+  * [void](#) **RestorePlaylistTab** (Tab tab)
+
+Namespace: **Bloom.Browser.Modules.SongModule.Services**
+
+* **SongService**
+  * [void](#) **DuplicateSongTab** (Guid tabId)
+  * [void](#) **NewSongTab** (Buid songBuid)
+  * [void](#) **RestoreSongTab** (Tab tab)
