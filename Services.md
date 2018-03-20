@@ -18,3 +18,8 @@ The following services are available to all applications.
   * [void](#) **MoveAlbumArtwork** (Library library, Album album)
   * [string](#) **MoveMediaFile** (Library library, SongMedia songMedia, Album album)
   * [string](#) **SaveAlbumImage** (Library library, Image image, Album album)
+* **MediaTagService**
+  * [Image](#) **ReadMediaImage** (string filePath)
+  * [MediaTag](#) **ReadMediaTag** (string filePath)
+  * [void](#) **WriteMediaImage** (string filePath, Image mediaImage)
+  * [void](#) **WriteMediaTag** (string filePath, MediaTag mediaTag)
