@@ -12,6 +12,8 @@ The library module instantiates the necessary controls, and then publishes the A
 
 ## Global Events ##
 
+These are events available to all applications. The Browser and Analytics applications both use the same tab events.
+
 * AddTabEvent <[TabControl](#)>
 * ApplicationLoadedEvent 
 * ChangeUserEvent <[User](#)>
@@ -55,3 +57,12 @@ The library module instantiates the necessary controls, and then publishes the A
 * UserChangedEvent
 * UserUpdatedEvent
 
+## Analytics Events ##
+
+* ChangeTabViewEvent <[Tuple<Guid, ViewType>](#)>
+
+## Browser Events ##
+
+* ChangeTabViewEvent <[Tuple<Guid, ViewType>](#)>
+* ShowAddMusicModalEvent
+* ShowCreateNewLibraryModalEvent
