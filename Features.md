@@ -1,5 +1,14 @@
-## Browser Features ##
+### Suite Features ###
 
-## Player Features ##
+* Multiple User Profiles
+* Skinnable UI
 
-## Analytics Features ##
+### Browser Features ###
+
+* Tabbed Interface
+
+### Player Features ###
+
+### Analytics Features ###
+
+* Tabbed Interface
